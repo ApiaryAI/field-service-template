@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="610" viewBox="0 0 520 610">
+  <rect x="13" y="13" width="494" height="584" rx="6" fill="none" stroke="#505050" stroke-dasharray="7 7"/>
+  <g transform="translate(215,238)" fill="none" stroke="#aaa" stroke-width="3" stroke-linejoin="round">
+    <rect width="90" height="73" rx="5"/><circle cx="25" cy="23" r="6"/><path d="M5 62l22-21 16 14 18-24 23 31"/>
+  </g>
+  <text x="260" y="353" text-anchor="middle" fill="#ddd" font-family="Arial, sans-serif" font-size="21">Featured image</text>
+</svg>

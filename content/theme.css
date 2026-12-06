@@ -1,0 +1,31 @@
+/* Default colours, fonts, spacing and radii. */
+@font-face {
+  font-family: 'Libre Franklin';
+  src: url('/libre-franklin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --c-bg: #ffffff;
+  --c-pale: #f3f3f3;
+  --c-text: #151515;
+  --c-body: #303030;
+  --c-muted: #5c5c5c;
+  --c-line: #e2e2e2;
+  --c-line-2: #bdbdbd;
+  --c-red: #CD2B26;
+  --c-ink: #151515;
+  --c-ink-2: #303030;
+  --c-on-ink: #f3f3f3;
+  --c-on-ink-dim: #8a8a8a;
+  --radius: 6px;
+  --radius-lg: 10px;
+  --gutter: clamp(18px, 4vw, 40px);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --font: 'Libre Franklin', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace;
+  --shadow: 0 20px 40px -26px rgb(21 21 21 / 0.45);
+  color-scheme: light;
+}
+

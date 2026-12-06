@@ -1,0 +1,31 @@
+{
+  "name": "field-service-template",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/test-enquiries.cjs && node scripts/test-tracking.cjs",
+    "check:projects": "node scripts/test-projects.cjs --production",
+    "check:seo": "python3 scripts/verify-seo.py --environment production",
+    "check": "npm run typecheck && npm test && VERCEL_ENV=production next build && npm run check:projects && npm run check:seo"
+  },
+  "dependencies": {
+    "@vercel/analytics": "2.0.1",
+    "@vercel/speed-insights": "2.1.1",
+    "botid": "^1.5.11",
+    "marked": "18.0.14",
+    "next": "^16.4.6",
+    "posthog-js": "1.438.15",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "typescript": "latest"
+  }
+}

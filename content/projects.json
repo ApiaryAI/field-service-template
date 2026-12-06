@@ -1,0 +1,28 @@
+[
+  {
+    "slug": "sample-job-yourtown",
+    "title": "Sample project walkthrough",
+    "summary": "An example of how to present the problem, the work and the outcome of a job.",
+    "location": "Yourtown",
+    "customer": { "name": "Example facilities business (fictional)" },
+    "serviceSlug": "repairs-yourtown",
+    "problem": "A paragraph on what the customer found wrong and how it was affecting them. Use the customer's words where you can, and only details the business can confirm.",
+    "work": "A paragraph on what the business did about it, in the order it was done. Name parts and methods plainly, and leave out anything you would have to guess.",
+    "outcome": "A paragraph on how things stood when the job was finished, and what someone with the same problem should do next.",
+    "status": "published",
+    "workType": "completed",
+    "example": false,
+    "images": [
+      {
+        "src": "/projects/sample/photo-1.jpg",
+        "alt": "Placeholder for a photo of the job; describe what the real photo shows",
+        "caption": "A caption that says what the photo shows."
+      },
+      {
+        "src": "/projects/sample/photo-2.jpg",
+        "alt": "Placeholder for a second photo of the job; describe what the real photo shows",
+        "caption": "A second caption."
+      }
+    ]
+  }
+]

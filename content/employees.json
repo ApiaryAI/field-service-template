@@ -1,0 +1,45 @@
+[
+  {
+    "slug": "alex-morgan",
+    "name": "Alex Morgan",
+    "example": true,
+    "role": "Field technician",
+    "group": "Technicians",
+    "location": "Yourtown",
+    "phone": "+61 491 570 156",
+    "email": "alex.morgan@example.com",
+    "serviceDuties": [
+      { "slug": "maintenance-yourtown", "duty": "Alex checks and tests equipment during scheduled maintenance visits.", "specialism": "Equipment maintenance" },
+      { "slug": "repairs-yourtown", "duty": "Alex tests faulty equipment on site, identifies the cause and explains the repair options.", "specialism": "Equipment fault diagnosis" }
+    ],
+    "photo": "/team/alex-360.webp",
+    "photoSrcSet": "/team/alex-360.webp 360w, /team/alex-720.webp 720w",
+    "bio": "Alex visits customers on site to service equipment and find out why it has stopped working. After testing it, he explains what he found and whether it needs a repair or a return visit.",
+    "career": [
+      { "years": "2012–2016", "role": "Trade apprentice", "employer": "Regional service workshop" },
+      { "years": "2016–2021", "role": "Maintenance technician", "employer": "Field service team" },
+      { "years": "2021–present", "role": "Field technician" }
+    ],
+    "enjoys": "My favourite moment is finding the cause of a fault that’s been bothering someone for weeks. I like being able to show them exactly what happened."
+  },
+  {
+    "slug": "sam-ellis",
+    "name": "Sam Ellis",
+    "example": true,
+    "role": "Service coordinator",
+    "group": "Office",
+    "location": "Yourtown",
+    "serviceDuties": [
+      { "slug": "maintenance-yourtown", "duty": "Sam books the maintenance visit and confirms site access with the customer." },
+      { "slug": "repairs-yourtown", "duty": "Sam records the reported fault, books a technician and confirms the arrival time." }
+    ],
+    "photo": "/team/sam-360.webp",
+    "photoSrcSet": "/team/sam-360.webp 360w, /team/sam-720.webp 720w",
+    "bio": "When a customer calls, Sam asks what’s gone wrong, books a technician and confirms when they’ll arrive. She passes on the site contact and access details so the technician knows who to meet and how to get in.",
+    "career": [
+      { "years": "2017–2020", "role": "Customer service assistant" },
+      { "years": "2020–present", "role": "Service coordinator" }
+    ],
+    "enjoys": "I enjoy getting to know the people who call us. When a job is urgent, it feels good to ring back with the name of the person coming and a time they can count on."
+  }
+]

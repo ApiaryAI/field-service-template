@@ -1,0 +1,32 @@
+{
+  "_about": "Expected values for scripts/verify-seo.py, independent of the code that renders them. Update them with content/site.ts when the business details change. Optional: \"legal_baseline\" names a JSON record of policy wording carried over from an earlier website.",
+  "origin": "https://example.com",
+  "primary_pages": [
+    "/",
+    "/services/",
+    "/about/",
+    "/contact/",
+    "/privacy/",
+    "/terms/",
+    "/accessibility/",
+    "/cookies/",
+    "/services/maintenance-yourtown/",
+    "/services/repairs-yourtown/",
+    "/services/installation-yourtown/",
+    "/services/modernisation-yourtown/"
+  ],
+  "locale": "en_AU",
+  "language": "en-AU",
+  "social_image": "/social.jpg",
+  "organization": {
+    "name": "Example Trade Services",
+    "telephone": "+61400000000",
+    "email": "hello@example.com",
+    "logo": "/icon.png"
+  },
+  "service_area": "Yourtown, Australia",
+  "draft_note_markers": [
+    "ADD",
+    "VERIFY"
+  ]
+}

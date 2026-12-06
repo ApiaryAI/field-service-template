@@ -1,0 +1,14 @@
+node_modules/
+.vercel/
+.next/
+out/
+.sites-runtime/
+.env*
+!.env.example
+*.tsbuildinfo
+
+# Local-only reference material (copied source and Next.js docs)
+reference/
+.reference/
+
+__pycache__/
