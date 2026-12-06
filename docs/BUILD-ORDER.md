@@ -12,9 +12,9 @@ The rules in the root `AGENTS.md` apply at every step. The most important one he
 | --- | --- | --- |
 | GitHub | Holds the site's code. "Use this template" makes the copy for a new business | Free |
 | An AI coding assistant (Claude Code, Codex or similar) | Does the build. It must be the coding tool that can read and change files, not only a chat window | Paid subscription |
-| Vercel | Hosts the site and rebuilds it on every change. Bot protection on the enquiry form also runs here | Check the current plans. The free plan is for personal, non-commercial use, so a business site normally needs the paid plan |
+| Vercel | Hosts the site and rebuilds it on every change. Bot protection on the enquiry form also runs here | Check the current plans. Vercel's terms limit the free plan to personal or non-commercial use, so a business site normally needs the paid plan |
 | Resend | Sends the enquiry form emails | Free tier is enough for an enquiry form |
-| A domain registrar | The domain name, and access to its DNS settings | Yearly fee. A .com.au name needs an ABN |
+| A domain registrar | The domain name, and access to its DNS settings | Yearly fee. A .com.au name usually needs an ABN or ACN |
 | Google Workspace (recommended) or a free Google account | An email address at the business's own domain, and one login for Search Console and the Google Business Profile | Workspace is paid per user per month. A free Google account also works |
 
 Optional, only if the business wants tracking: Google Analytics, Google Ads, Meta, PostHog. Each stays off until its ID is set (see `.env.example`).
