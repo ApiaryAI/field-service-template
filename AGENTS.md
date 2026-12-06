@@ -43,6 +43,7 @@ It ships as a made-up placeholder business, "Example Trade Services" in "Yourtow
 | `lib/` | The working-out between content and pages: types, lookups, menus, search metadata, enquiry handling, tracking | `lib/AGENTS.md` |
 | `public/` | Photos, logos, fonts and icons served as they are | "Photos and files in public/" below |
 | `scripts/` | The checks that `npm run check` runs | `scripts/AGENTS.md` |
+| `docs/` | `BUILD-ORDER.md`: the order for building a real site, and the accounts and programs needed | the file itself |
 
 Files at the top level:
 
@@ -91,7 +92,7 @@ Use Node.js 22 and npm.
 
 ## Turning the template into a real site
 
-Work in this order, so the checks can pass at each stage:
+`docs/BUILD-ORDER.md` has the full order from first facts to launch, and the accounts and programs a build needs. Read it before starting a new site. The content steps in the middle of that order are these, worked through so the checks can pass at each stage:
 
 1. `content/site.ts`: identity, contacts, address of the website, area, logo.
 2. `content/theme.css`: the business's own colours and font. Use the business's real brand colours; do not invent an accent.

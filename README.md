@@ -87,3 +87,5 @@ This runs type checks, enquiry and tracking tests, a production build, project c
 ## Working with an AI assistant
 
 `AGENTS.md` at the top of the repository, and the `AGENTS.md` in each main folder, tell an AI assistant how this site is put together and what it must not do. `CLAUDE.md` points Claude at the same file. Keep them up to date when you change how the site works.
+
+For the full order of a build, from collecting the facts to launch, and the accounts and programs needed, see `docs/BUILD-ORDER.md`.
