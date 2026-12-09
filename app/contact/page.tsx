@@ -1,3 +1,4 @@
+import { contactHref } from '../../lib/demo';
 import { pageMetadata } from '../../lib/seo';
 import type { Metadata } from 'next';
 import { PageHero } from '../../components/blocks';
@@ -16,7 +17,7 @@ export default function Contact() {
         title={copy.contactPage.title}
         intro={copy.contactPage.intro}
       >
-        {on('emergency') && <p className="sx-urgent reveal"><strong>{sections.emergency.label}</strong> {sections.emergency.text} <a href={sections.emergency.tel}>Call {sections.emergency.phone}</a></p>}
+        {on('emergency') && <p className="sx-urgent reveal"><strong>{sections.emergency.label}</strong> {sections.emergency.text} <a href={contactHref(sections.emergency.tel)}>Call {sections.emergency.phone}</a></p>}
       </PageHero>
       <section className="section">
         <EnquiryPanel />

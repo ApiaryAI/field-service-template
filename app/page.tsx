@@ -30,7 +30,7 @@ export default function Home() {
             <h1 id="hk-hero-title" className="reveal">{hl(t.title)}</h1>
             <p className="lede reveal">{t.lede}</p>
             <div className="hk-hero__actions reveal">
-              {t.primaryAction ? <Link className="btn" href={t.primaryAction.href}>{t.primaryAction.label}</Link> : <a className="btn" href={company.tel}>Call {company.phone}</a>}
+              {t.primaryAction ? <Link className="btn" href={t.primaryAction.href}>{t.primaryAction.label}</Link> : <a className="btn" href={company.phoneHref}>Call {company.phone}</a>}
               <Link className="btn btn--ghost" href="/contact">{copy.cta.button} <Arrow /></Link>
             </div>
             {on('heroFacts') && (
@@ -74,7 +74,7 @@ export default function Home() {
               ))}
             </div>
             {sections.channels.urgentStrip && (
-              <a className="hk-aux reveal" href={company.tel}>
+              <a className="hk-aux reveal" href={company.phoneHref}>
                 <span className="hk-aux__body">
                   <strong>{t.channels.urgentTitle}</strong>
                   <span>{fill(t.channels.urgentText)}</span>

@@ -1,3 +1,4 @@
+import { IS_TEMPLATE_DEMO } from './lib/demo';
 import type { NextConfig } from 'next';
 import { withBotId } from 'botid/next/config';
 import { site } from './content/site';
@@ -24,6 +25,7 @@ const config: NextConfig = {
   },
   // The host's own spare address (name.vercel.app) shows the same pages; keep that copy out of search results.
   async headers() {
+    if (IS_TEMPLATE_DEMO) return [{ source: '/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] }];
     if (siteHost.endsWith('.vercel.app')) return [];
     return [{ source: '/:path*', has: [{ type: 'host', value: '.*\\.vercel\\.app' }], headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] }];
   },
@@ -37,4 +39,4 @@ const config: NextConfig = {
     ];
   },
 };
-export default withBotId(config);
+export default IS_TEMPLATE_DEMO ? config : withBotId(config);

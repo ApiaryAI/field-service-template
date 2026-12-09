@@ -1,3 +1,4 @@
+import { contactHref } from '../lib/demo';
 import { getEmployees, getTeamLayout } from "../lib/employees";
 import { LinkedPhotoCard } from "./LinkedPhotoCard";
 import { EmployeePortrait } from "./Team";
@@ -51,7 +52,7 @@ export function EmergencyBar() {
       <div className="container sx-emergency__inner">
         <strong>{e.label}</strong>
         <span>{e.text}</span>
-        <a href={e.tel}>Call {e.phone}</a>
+        <a href={contactHref(e.tel)}>Call {e.phone}</a>
       </div>
     </div>
   );
@@ -142,8 +143,8 @@ function EmployeeList({ members, heading, even = false }: { members: ReturnType<
           />
           {(member.phone || member.email) && (
             <dl className="hk-staff__contact">
-              {member.phone && <div><dt className="visually-hidden">Phone</dt><dd><a href={`tel:${member.phone.replace(/[\s().-]/g, "")}`}>{member.phone}</a></dd></div>}
-              {member.email && <div><dt className="visually-hidden">Email</dt><dd><a href={`mailto:${member.email}`}>{member.email}</a></dd></div>}
+              {member.phone && <div><dt className="visually-hidden">Phone</dt><dd><a href={contactHref(`tel:${member.phone.replace(/[\s().-]/g, "")}`)}>{member.phone}</a></dd></div>}
+              {member.email && <div><dt className="visually-hidden">Email</dt><dd><a href={contactHref(`mailto:${member.email}`)}>{member.email}</a></dd></div>}
             </dl>
           )}
         </div>

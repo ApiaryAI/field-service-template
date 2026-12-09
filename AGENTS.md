@@ -107,7 +107,7 @@ Use Node.js 22 and npm.
 9. Replace `app/favicon.ico`, `app/icon.svg`, `public/icon.png`, `public/logo.svg` and `public/social.jpg`.
 10. `npm run check`, then read the built pages on a phone-width screen.
 
-Before launch nothing may remain of the placeholder business: search the repository for `Example Trade`, `Yourtown`, `example.com`, `0400 000 000` and `example: true`.
+Before launch nothing may remain of the placeholder business: search the repository for `Example Trade`, `Yourtown`, `example.com`, `0491 570 006` and `example: true`.
 
 ## Images: WebP by default
 

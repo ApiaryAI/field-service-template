@@ -11,7 +11,7 @@ export default function NotFound() {
         <p className="lede">{copy.notFound.text}</p>
         <div className="hk-hero__actions">
           <Link className="btn" href="/">{copy.notFound.homeButton}</Link>
-          <a className="btn btn--ghost" href={company.tel}>Call {company.phone}</a>
+          <a className="btn btn--ghost" href={company.phoneHref}>Call {company.phone}</a>
         </div>
       </div>
     </section>

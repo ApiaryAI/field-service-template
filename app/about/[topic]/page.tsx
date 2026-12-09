@@ -1,3 +1,4 @@
+import { contactHref } from '../../../lib/demo';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Breadcrumbs } from '../../../components/Breadcrumbs';
@@ -125,8 +126,8 @@ function CapabilityStatement() {
       <div className="container hk-cap__grid">
         <h2 id="cap-contact">Business enquiries</h2>
         <div className="hk-cap__contact">
-          <a className="hk-cap__phone" href={`tel:${phone.replace(/[\s().-]/g, '')}`}>{phone}</a>
-          <p><a href={`mailto:${email}`}>{email}</a></p>
+          <a className="hk-cap__phone" href={contactHref(`tel:${phone.replace(/[\s().-]/g, '')}`)}>{phone}</a>
+          <p><a href={contactHref(`mailto:${email}`)}>{email}</a></p>
           {contact && <p className="hk-cap__person">{contact.name}{contact.role && <span>, {contact.role}</span>}</p>}
           <p className="hk-cap__actions">
             {statement?.pdf && <a className="btn" href={statement.pdf} download>Download PDF</a>}

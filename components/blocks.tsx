@@ -1,3 +1,4 @@
+import { contactHref } from '../lib/demo';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { copy } from '../content/copy';
@@ -28,9 +29,9 @@ export function PageHero({ eyebrow, title, intro, children, centred = false }: {
 export function ContactList({ compact = false }: { compact?: boolean }) {
   return (
     <dl className={`hk-contact${compact ? ' hk-contact--compact' : ''}`}>
-      <div><dt>{copy.contact.phoneLabel}</dt><dd><a href={company.tel}>{company.phone}</a></dd></div>
-      <div><dt>{copy.contact.emailLabel}</dt><dd><a href={`mailto:${company.email}`}>{company.email}</a></dd></div>
-      {on('emergency') && <div className="hk-contact__urgent"><dt>{sections.emergency.label}</dt><dd><a href={sections.emergency.tel}>{sections.emergency.phone}</a></dd></div>}
+      <div><dt>{copy.contact.phoneLabel}</dt><dd><a href={company.phoneHref}>{company.phone}</a></dd></div>
+      <div><dt>{copy.contact.emailLabel}</dt><dd><a href={company.emailHref}>{company.email}</a></dd></div>
+      {on('emergency') && <div className="hk-contact__urgent"><dt>{sections.emergency.label}</dt><dd><a href={contactHref(sections.emergency.tel)}>{sections.emergency.phone}</a></dd></div>}
     </dl>
   );
 }
@@ -44,7 +45,7 @@ export function Cta({ title = copy.cta.title, text }: { title?: string; text?: s
           <p className="reveal">{text ?? copy.cta.text}</p>
         </div>
         <div className="hk-cta__actions reveal">
-          <a className="btn" href={company.tel}>Call {company.phone}</a>
+          <a className="btn" href={company.phoneHref}>Call {company.phone}</a>
           <Link className="btn btn--ghost" href="/contact">{copy.cta.button} <Arrow /></Link>
         </div>
       </div>
@@ -123,7 +124,7 @@ export function Footer({ menus }: { menus: Menu[] }) {
         </div>
       )}
       <div className="container hk-footer__base">
-        <span>© {company.name}{licenceNumbers && <> · {licenceNumbers}</>}{site.credit && <> · <span className="hk-footer__credit">{site.credit.label} <a href={site.credit.url}>{site.credit.name}</a></span></>}</span>
+        <span>© {company.name}{licenceNumbers && <> · {licenceNumbers}</>}{site.credit && <> · <span className="hk-footer__credit">{site.credit.label} <a href={site.credit.url} rel="nofollow">{site.credit.name}</a></span></>}</span>
         <nav aria-label="Legal">
           <ul className="hk-footer__legal">
             {policyLinks.map((l) => <li key={l.href}><Link href={l.href}>{l.label}</Link></li>)}

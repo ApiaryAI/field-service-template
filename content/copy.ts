@@ -119,7 +119,7 @@ export const copy = {
   },
 
   contactPage: {
-    description: 'Contact Example Trade Services on 0400 000 000 or hello@example.com.',
+    description: 'Contact Example Trade Services on 0491 570 006 or hello@example.com.',
     eyebrow: 'Contact',
     title: 'Talk to the team',
     intro: 'Call, or send the details of your job online.',
