@@ -6,6 +6,8 @@ A standalone Next.js website for a service business. It opens with neutral conte
 
 This is a complete website for a business that sells a service and wants enquiries: a plumber, a sign shop, a law firm, a clinic. It is filled with a made-up business so you can see every part working. You make a copy, then replace the sample business with your own facts, photos and words.
 
+See it running as a live website: https://field-service-website-template.vercel.app/
+
 1. On GitHub, choose **Use this template**, then **Create a new repository**. That makes a copy in your own account.
 2. Open your copy on your computer with an AI coding assistant, such as Claude Code or Codex.
 3. Tell it to read `AGENTS.md` and `docs/BUILD-ORDER.md` first, then work through the steps with you.
