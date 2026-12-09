@@ -34,7 +34,7 @@ The business should own every one of these accounts. Do not put a client's domai
 
 Three services each ask for records at the registrar. They sit side by side.
 
-- Vercel: points the domain at the site.
+- Vercel: points the domain at the site. Vercel shows the exact records once the domain is added to the project (step 18).
 - Resend: proves the domain so enquiry emails can be sent from it.
 - Google Workspace: proves the domain and routes its email.
 
@@ -72,7 +72,15 @@ Steps marked **Ask the owner** need an answer only the business can give. Stop t
 ### Launch
 
 17. **Redirects:** in `next.config.ts`, send every old address from step 2 to its new page.
-18. **Launch settings. Ask the owner.** Connect the domain in Vercel. Verify the domain in Resend, then set `RESEND_API_KEY` and `ENQUIRY_FROM_EMAIL` in Vercel's Production settings. Add tracking IDs only if the business wants them. Keys never go in the repository.
+18. **Launch settings. Ask the owner.** These steps need the owner's own logins, so the owner does them or does them with you watching.
+    - **Vercel project:** in Vercel, import the GitHub repository as a new project, if that has not been done yet.
+    - **Domain:** the owner buys the domain from whichever registrar they choose. Then add the domain to this Vercel project (Settings, Domains). Vercel shows the DNS records that domain needs. Enter exactly those records at the registrar and wait until Vercel shows the domain as valid. Use the records Vercel displays for this project; do not copy values from another site or from memory.
+    - **Enquiry form email (Resend):** until this is done the form only opens the visitor's own email app. In Resend, add the business's domain, enter the DNS records Resend shows at the registrar and wait for it to show as verified. Create an API key. In the Vercel project (Settings, Environment Variables, Production) set `RESEND_API_KEY` to that key and `ENQUIRY_FROM_EMAIL` to a sender on the verified domain. Enquiries are delivered to `email` in `content/site.ts`.
+    - **Page and speed statistics (Vercel):** in the Vercel project, switch on Web Analytics and Speed Insights, then set `NEXT_PUBLIC_VERCEL_ANALYTICS=1` and `NEXT_PUBLIC_VERCEL_SPEED_INSIGHTS=1`. Both need both halves: the switch in Vercel and the setting.
+    - **Other tracking, only if the business wants it:** Google Analytics, Google Ads, Meta Pixel and PostHog each stay off until their ID is set (names in `.env.example`). Setting any of them makes the cookie banner appear, and they load only after a visitor accepts. Update `content/policies.tsx` to name every service that is switched on.
+    - **Search Console:** the owner adds the site in Search Console. If they choose the HTML tag method, put the token in `googleVerification` in `content/site.ts`.
+    - **Redeploy after changing any setting.** Settings are read when the site is built, so a change does nothing until the next deployment. Keys never go in the repository.
+    - Bot protection on the enquiry form (Vercel BotID, basic mode) is already in the code and needs no account or key.
 19. **Send a real test enquiry** from the live site and confirm the email arrives.
 20. **Google:** verify the site in Search Console and submit the sitemap. Point the Google Business Profile's website link at the new site.
 21. **Write a handover note:** what is live, what is still switched off for lack of content, what was not verified, and what still needs the owner's answer.
