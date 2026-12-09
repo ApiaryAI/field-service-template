@@ -80,7 +80,7 @@ const sections: Sections = {
     // the site: services, sectors, licences, insurance, memberships and projects. Only these few facts are entered here.
     established: '2014',
     teamSize: 'XX staff',
-    contact: { name: 'Name of contact', role: 'Role', phone: '0400 000 000', email: 'hello@example.com' },
+    contact: { name: 'Name of contact', role: 'Role', phone: '0491 570 006', email: 'hello@example.com' },
     // Photos across the foot of the cover. These reuse the AI-made example photos; replace them with the business's own.
     photos: [
       { src: '/values/technician-fitting-safety-lockout-tag', alt: 'A technician in safety glasses fits a red lock and tag to a switchboard isolator.' },

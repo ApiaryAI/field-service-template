@@ -1,3 +1,4 @@
+import { IS_TEMPLATE_DEMO } from './demo';
 import { copy } from '../content/copy';
 import { company, navLinks, teamProfile } from './content';
 import { getProjects } from './projects';
@@ -53,7 +54,7 @@ export function getMenus(showGuides: boolean): Menu[] {
     '/contact': {
       blurb: m.contact.blurb,
       overview: m.contact.overview,
-      items: [{ href: company.tel, label: `Call ${company.phone}` }, { href: `mailto:${company.email}`, label: m.contact.emailLink }],
+      items: IS_TEMPLATE_DEMO ? [] : [{ href: company.tel, label: `Call ${company.phone}` }, { href: `mailto:${company.email}`, label: m.contact.emailLink }],
     },
   };
   return navLinks(showGuides).map((link) => ({ ...link, ...details[link.href] }));

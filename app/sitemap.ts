@@ -1,3 +1,4 @@
+import { IS_TEMPLATE_DEMO } from '../lib/demo';
 import type { MetadataRoute } from 'next';
 import { getProjects } from '../lib/projects';
 import { getGuides, MIN_PUBLISHED, publishedCount } from '../lib/guides';
@@ -10,6 +11,7 @@ import { servicePages, servicePagePath } from '../lib/service-pages';
 export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  if (IS_TEMPLATE_DEMO) return [];
   const pages = ['/', '/services/'];
   if (on('projects')) pages.push('/projects/');
   pages.push('/about/', '/contact/', '/privacy/');

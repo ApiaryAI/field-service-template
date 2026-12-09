@@ -34,7 +34,7 @@ export default async function ProjectDetail({ params }: Props) {
   return <>
     <PageHero centred eyebrow={project.example ? 'Example project layout' : project.location || 'Our work'} title={project.title} intro={project.summary}>
       <div className="hk-hero__actions">
-        <a className="btn" href={company.tel}>Call {company.phone}</a>
+        <a className="btn" href={company.phoneHref}>Call {company.phone}</a>
         <a className="btn btn--ghost" href="#enquire">Enquire about similar work <Arrow /></a>
       </div>
     </PageHero>
@@ -62,7 +62,7 @@ export default async function ProjectDetail({ params }: Props) {
           {project.enquiryCopy?.areaLink && (
             <p><a href={project.enquiryCopy.areaLink.href}>{project.enquiryCopy.areaLink.label}</a></p>
           )}
-          <p>Call {company.name} on <a href={company.tel}>{company.phone}</a>.</p>
+          <p>Call {company.name} on <a href={company.phoneHref}>{company.phone}</a>.</p>
           <Link className="btn" href={servicePagePath(service.slug)}>{serviceName(service.slug)} <Arrow /></Link>
         </aside>
       </div>

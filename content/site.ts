@@ -9,8 +9,8 @@ export const site = {
   /** Public trading name and the legal entity that operates the business. */
   name: 'Example Trade Services',
   legalName: 'Example Trade Operations Pty Ltd',
-  phone: '0400 000 000',
-  tel: 'tel:+61400000000',
+  phone: '0491 570 006',
+  tel: 'tel:+61491570006',
   /** Enquiries from the website form are delivered here. */
   email: 'hello@example.com',
   /** Public business address, one line per entry. An empty list hides it in the footer. */

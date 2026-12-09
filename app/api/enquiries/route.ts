@@ -1,3 +1,4 @@
+import { IS_TEMPLATE_DEMO } from '../../../lib/demo';
 import { createEnquiryHandler } from '../../../lib/enquiry-server';
 import { SITE_URL } from '../../../lib/seo';
 import { checkBotId } from 'botid/server';
@@ -6,6 +7,7 @@ export const runtime = 'nodejs';
 export const maxDuration = 15;
 
 export async function POST(request: Request) {
+  if (IS_TEMPLATE_DEMO) return new Response(null, { status: 404 });
   const origins = [SITE_URL];
   if (process.env.VERCEL_ENV !== 'production' && process.env.VERCEL_URL) origins.push(`https://${process.env.VERCEL_URL}`);
   if (process.env.NODE_ENV === 'development') origins.push('http://localhost:3000', 'http://127.0.0.1:3000');

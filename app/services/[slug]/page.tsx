@@ -69,7 +69,7 @@ export default async function ServiceDetail({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }} />
       <PageHero centred eyebrow={site.area.label} title={page.brand ? brandHeading(page.title) : page.title} intro={page.intro}>
         <div className="hk-hero__actions">
-          <a className="btn" href={company.tel}>Call {company.phone}</a>
+          <a className="btn" href={company.phoneHref}>Call {company.phone}</a>
           <a className="btn btn--ghost" href="#enquire">{copy.servicePage.enquireButton} <Arrow /></a>
         </div>
       </PageHero>

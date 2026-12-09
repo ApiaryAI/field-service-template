@@ -1,3 +1,4 @@
+import { IS_TEMPLATE_DEMO } from './demo';
 import type { Metadata } from 'next';
 import { site } from '../content/site';
 import { company } from './content';
@@ -10,7 +11,7 @@ export const SITE_DESCRIPTION = site.description;
 
 // Vercel supplies this at build time. Local builds and previews stay excluded.
 // NODE_ENV alone is insufficient: preview deployments also build in production mode.
-export const IS_PRODUCTION_DEPLOYMENT = process.env.VERCEL_ENV === 'production';
+export const IS_PRODUCTION_DEPLOYMENT = process.env.VERCEL_ENV === 'production' && !IS_TEMPLATE_DEMO;
 
 // Preview shares must load their image from the preview, before the domain moves.
 const IMAGE_BASE_URL = !IS_PRODUCTION_DEPLOYMENT && process.env.VERCEL_URL
@@ -27,7 +28,7 @@ export function pageMetadata(path: string, title: string, description: string, i
   return {
     title,
     description,
-    alternates: { canonical: siteUrl(path) },
+    alternates: IS_TEMPLATE_DEMO ? undefined : { canonical: siteUrl(path) },
     robots: {
       index: IS_PRODUCTION_DEPLOYMENT && index,
       follow: IS_PRODUCTION_DEPLOYMENT,

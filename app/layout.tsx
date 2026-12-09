@@ -1,3 +1,5 @@
+import { IS_TEMPLATE_DEMO } from '../lib/demo';
+import { demoCopy } from '../content/demo';
 import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import { Footer } from '../components/blocks';
@@ -30,7 +32,7 @@ export const metadata: Metadata = {
     title: site.openGraph.title,
     description: site.openGraph.description,
   },
-  formatDetection: { telephone: true, email: true },
+  formatDetection: { telephone: !IS_TEMPLATE_DEMO, email: !IS_TEMPLATE_DEMO },
 };
 
 export const viewport: Viewport = {
@@ -46,14 +48,15 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
   return (
     <html lang={site.language} data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(businessStructuredData).replace(/</g, '\\u003c') }} />
+        {!IS_TEMPLATE_DEMO && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(businessStructuredData).replace(/</g, '\\u003c') }} />}
         <script dangerouslySetInnerHTML={{ __html: motionBootScript }} />
         {site.fontPreload && <link rel="preload" href={site.fontPreload} as="font" type="font/woff2" crossOrigin="" />}
       </head>
-      <body>
+      <body className={IS_TEMPLATE_DEMO ? 'hk-demo-site' : undefined}>
         {/* One slot either way, so switching the bar off leaves the page's element ids exactly as before. */}
         {on('emergency') ? <><a className="skip-link" href="#main">Skip to content</a><EmergencyBar /></> : <a className="skip-link" href="#main">Skip to content</a>}
         <Header menus={menus} />
+        {IS_TEMPLATE_DEMO && <aside className="hk-demo-notice"><p className="container">{demoCopy.banner}</p></aside>}
         <main id="main" tabIndex={-1}>{children}</main>
         <Footer menus={menus} />
         {IS_PRODUCTION_DEPLOYMENT && <Tracking production />}

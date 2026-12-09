@@ -1,10 +1,14 @@
 import { site } from '../content/site';
+import { contactHref } from './demo';
 import { on, sections } from './sections';
 
 /* Engine view of the business content. The facts and wording live in content/;
    components import them from here so the shapes stay in one place. */
 
-export const company = { name: site.name, phone: site.phone, tel: site.tel, email: site.email };
+export const company = {
+  name: site.name, phone: site.phone, tel: site.tel, email: site.email,
+  phoneHref: contactHref(site.tel), emailHref: contactHref(`mailto:${site.email}`),
+};
 
 /** Legal pages, linked from the footer bar and from each policy page. */
 export const policyLinks = [

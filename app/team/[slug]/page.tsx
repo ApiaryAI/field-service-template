@@ -1,3 +1,4 @@
+import { contactHref } from '../../../lib/demo';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getEmployees } from '../../../lib/employees';
@@ -68,8 +69,8 @@ export default async function EmployeePage({ params }: Props) {
               <section aria-labelledby="employee-contact">
                 <h2 id="employee-contact" className="hk-team__subhead">{member.example ? 'Example contact details' : 'Contact details'}</h2>
                 <dl className="hk-contact hk-contact--compact">
-                  {member.phone && <div><dt>Work phone</dt><dd><a href={`tel:${member.phone.replace(/[\s().-]/g, '')}`}>{member.phone}</a></dd></div>}
-                  {member.email && <div><dt>Work email</dt><dd><a href={`mailto:${member.email}`}>{member.email}</a></dd></div>}
+                  {member.phone && <div><dt>Work phone</dt><dd><a href={contactHref(`tel:${member.phone.replace(/[\s().-]/g, '')}`)}>{member.phone}</a></dd></div>}
+                  {member.email && <div><dt>Work email</dt><dd><a href={contactHref(`mailto:${member.email}`)}>{member.email}</a></dd></div>}
                 </dl>
               </section>
             )}

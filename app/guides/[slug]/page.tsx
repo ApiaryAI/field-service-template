@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 /** The help box line, with {phoneLink} as a call link. */
 function helpText(text: string) {
   const [before, after = ''] = fill(text).split('{phoneLink}');
-  return <>{before}<a href={company.tel}>{company.phone}</a>{after}</>;
+  return <>{before}<a href={company.phoneHref}>{company.phone}</a>{after}</>;
 }
 
 export default async function GuidePage({ params }: { params: Promise<{ slug: string }> }) {

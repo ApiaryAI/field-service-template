@@ -1,3 +1,4 @@
+import { contactHref } from '../lib/demo';
 import Link from 'next/link';
 import { company } from '../lib/content';
 import { PageHero } from './blocks';
@@ -8,7 +9,7 @@ export type BusinessPolicyRecord = { title: string; blocks: Block[] };
 
 function policyText(text: string) {
   return text.split(/([A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,})/gi).map((part, i) =>
-    part.includes('@') ? <a key={i} href={`mailto:${part}`}>{part}</a> : part,
+    part.includes('@') ? <a key={i} href={contactHref(`mailto:${part}`)}>{part}</a> : part,
   );
 }
 

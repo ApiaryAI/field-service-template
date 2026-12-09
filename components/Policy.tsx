@@ -24,8 +24,8 @@ export function PolicyLayout({ eyebrow, title, intro, updated, children }: { eye
 export function PolicyContacts() {
   return (
     <ul>
-      <li>Phone: <a href={company.tel}>{company.phone}</a></li>
-      <li>Email: <a href={`mailto:${company.email}`}>{company.email}</a></li>
+      <li>Phone: <a href={company.phoneHref}>{company.phone}</a></li>
+      <li>Email: <a href={company.emailHref}>{company.email}</a></li>
     </ul>
   );
 }

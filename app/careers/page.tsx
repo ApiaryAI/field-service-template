@@ -1,3 +1,4 @@
+import { contactHref } from '../../lib/demo';
 import { notFound } from 'next/navigation';
 import { Arrow, PageHero } from '../../components/blocks';
 import { Team } from '../../components/Sections';
@@ -30,14 +31,14 @@ export default function Careers() {
           {(r.location || r.type) && <ul className="cx-chips">{[r.location, r.type].filter(Boolean).map(t => <li key={t}>{t}</li>)}</ul>}
           <p>{r.summary}</p>
         </div>
-        <a className="btn" href={`mailto:${s.applyEmail}?subject=${encodeURIComponent(`Application: ${r.title}`)}`}>Apply now <Arrow /></a>
+        <a className="btn" href={contactHref(`mailto:${s.applyEmail}?subject=${encodeURIComponent(`Application: ${r.title}`)}`)}>Apply now <Arrow /></a>
       </li>)}</ul>}
-      <p className="cx-general">{s.roles.length ? 'Don’t see the right role?' : 'There are no open roles right now.'} <a href={`mailto:${s.applyEmail}?subject=General%20application`}>Send us your details</a> and we’ll keep them on file.</p>
+      <p className="cx-general">{s.roles.length ? 'Don’t see the right role?' : 'There are no open roles right now.'} <a href={contactHref(`mailto:${s.applyEmail}?subject=General%20application`)}>Send us your details</a> and we’ll keep them on file.</p>
     </div></section>
     {a && <section className="section sx-dark" id="apprenticeships" aria-labelledby="sx-apprentices"><div className="container sx-split">
       <div className="reveal"><p className="eyebrow">Apprenticeships</p><h2 className="starter-section-title" id="sx-apprentices">{a.title}</h2>{a.paragraphs.map(p => <p key={p}>{p}</p>)}
         {a.points && <ul className="cx-ticks cx-ticks--dark">{a.points.map(p => <li key={p}>{p}</li>)}</ul>}
-        <a className="btn cx-apply" href={`mailto:${s.applyEmail}?subject=Apprenticeship%20application`}>Apply for an apprenticeship <Arrow /></a></div>
+        <a className="btn cx-apply" href={contactHref(`mailto:${s.applyEmail}?subject=Apprenticeship%20application`)}>Apply for an apprenticeship <Arrow /></a></div>
       {a.image && <img className="reveal cx-photo" src={a.image.src} alt={a.image.alt} width={960} height={640} loading="lazy" decoding="async" />}
     </div></section>}
     <Team />
