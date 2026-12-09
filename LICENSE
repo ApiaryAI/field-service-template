@@ -1,0 +1,38 @@
+Field Service Website Template Licence
+
+Copyright (c) 2026 Daniel Najda (https://danielnajda.com/)
+
+Permission is granted, free of charge, to any person obtaining a copy of this
+template and its files (the "Template") to use, copy, modify and publish the
+Template, including for a commercial website and including for a website built
+for a client, subject to the following conditions:
+
+1. Footer credit. Every website published from the Template, or from a
+   modified version of it, must show this credit in the footer of every page:
+
+       Website template by danielnajda.com
+
+   The address "danielnajda.com" must be readable text that a visitor can see
+   without taking any action, and it must be a working link to
+   https://danielnajda.com/. The credit must not be hidden, covered, made
+   unreadable by its size or colour, or marked so that search engines ignore
+   the link. In the Template the credit is the `credit` setting in
+   `content/site.ts`.
+
+2. Removing the credit. The credit may be removed only with written permission
+   from the copyright holder. Ask at https://danielnajda.com/.
+
+3. This notice. This licence must be kept, unchanged, in every copy of the
+   Template and of any substantial part of it.
+
+4. Other people's material. The social platform logos in `public/socials/`
+   belong to their owners and are covered by their owners' terms, not by this
+   licence. Their sources are listed in `public/socials/SOURCES.md`.
+
+THE TEMPLATE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE TEMPLATE OR THE USE OF OR OTHER DEALINGS IN
+THE TEMPLATE.

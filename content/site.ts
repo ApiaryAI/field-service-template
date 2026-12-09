@@ -74,6 +74,9 @@ export const site = {
     served: 'Yourtown, Australia',
   },
 
-  /** Footer credit for whoever built the site, or null to remove it. */
-  credit: null as { label: string; name: string; url: string } | null,
+  /** Footer credit for the template. The LICENSE file requires it in the footer of every page of
+   *  a published site, with the address visible and linked. Do not change or remove it without
+   *  written permission from the copyright holder. */
+  credit: { label: 'Website template by', name: 'danielnajda.com', url: 'https://danielnajda.com/' } as
+    { label: string; name: string; url: string } | null,
 };

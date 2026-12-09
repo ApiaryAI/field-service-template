@@ -2,6 +2,20 @@
 
 A standalone Next.js website for a service business. It opens with neutral content, four editable services across three groups, a sample project, three published sample guides and an enquiry form. The homepage and Services page use the same service catalogue. Each service has a detail page with its own enquiry flow.
 
+## Start here
+
+This is a complete website for a business that sells a service and wants enquiries: a plumber, a sign shop, a law firm, a clinic. It is filled with a made-up business so you can see every part working. You make a copy, then replace the sample business with your own facts, photos and words.
+
+1. On GitHub, choose **Use this template**, then **Create a new repository**. That makes a copy in your own account.
+2. Open your copy on your computer with an AI coding assistant, such as Claude Code or Codex.
+3. Tell it to read `AGENTS.md` and `docs/BUILD-ORDER.md` first, then work through the steps with you.
+
+`docs/BUILD-ORDER.md` lists the accounts and programs you need and the order to do the work in. The template is provided as is, without support.
+
+## Licence and footer credit
+
+You may use this template free of charge, including for a business website and for a site you build for a client. The condition is in the `LICENSE` file: every published site must keep the footer credit **Website template by danielnajda.com** on every page, as visible text that links to https://danielnajda.com/. It is the `credit` setting in `content/site.ts`. Removing it needs written permission.
+
 ## Run it locally
 
 Use Node.js 22 and npm. From the extracted folder run:
@@ -34,7 +48,7 @@ The homepage includes nine sample customer cards in the rotating carousel. Repla
 
 **Employee contact details.** Add a public work `phone` (including the country code) or `email` to an employee in `content/employees.json`. The profile uses these values for its call and email links and its Person structured data, and the same phone and email show in a strip at the bottom of that person's team card. Either field can be omitted. Replace the fictional technician’s example contact details when customising the template.
 
-**Footer social links.** The starter shows six example platforms above the legal links, each with its logo, name and outward arrow. Set `socials.items` in `content/sections.ts` to the business’s profiles, for example `{ name: 'LinkedIn', href: 'https://www.linkedin.com/company/your-company/' }`. Real profile links replace the examples and populate the organisation’s `sameAs` list. Set `socials.enabled` to false to hide the row.
+**Footer social links.** The starter shows six example platforms above the legal links, each with its logo and name. Set `socials.items` in `content/sections.ts` to the business’s profiles, for example `{ name: 'LinkedIn', href: 'https://www.linkedin.com/company/your-company/' }`. Real profile links replace the examples and populate the organisation’s `sameAs` list. Set `socials.enabled` to false to hide the row.
 
 **Footer address and office hours.** In `content/site.ts`, replace `addressLines` with the business’s public street address, suburb, state and postcode. Use an empty list to hide the address. Set `officeHours.week` to the public schedule for Monday through Sunday. Each day can show hours, “Closed” or “By appointment”. Set `officeHours.example` to false once the schedule is confirmed, or `officeHours.enabled` to false to hide it.
 
